@@ -47,18 +47,6 @@ image-gallery/
 
 ---
 
-📸 Preview
-
-(Add your project screenshot here)
-
----
-
-🌐 Live Demo
-
-(Add GitHub Pages link here after deployment)
-
----
-
 👨‍💻 Author
 
-- GitHub: https://github.com/YOUR_USERNAME
+- Mohamed Fahim S
